@@ -1,0 +1,12 @@
+public class PalindromeCheck {
+    public static void main(String[] args) {
+        String word = "level";
+        String reversed = new StringBuilder(word).reverse().toString();
+
+        if (word.equals(reversed)) {
+            System.out.println(word + " is a palindrome.");
+        } else {
+            System.out.println(word + " is not a palindrome.");
+        }
+    }
+}
